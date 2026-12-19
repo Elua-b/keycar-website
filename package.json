@@ -3,9 +3,9 @@
   "version": "0.1.1",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node initiate && next dev",
+    "build": "node initiate && next build",
+    "start": "node initiate && next start",
     "lint": "next lint",
     "create-admin": "node scripts/create-admin.mjs",
     "init-db": "node scripts/init-sqlite.mjs",
